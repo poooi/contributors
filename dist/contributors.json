@@ -581,7 +581,7 @@
       "poooi/plugin-server": 6,
       "poooi/plugin-ship-info": 638,
       "poooi/plugin-translator": 179,
-      "poooi/poi": 1136,
+      "poooi/poi": 1167,
       "poooi/poi-asset-themes": 16,
       "poooi/poi-release": 11,
       "poooi/poi-server": 203,
@@ -596,11 +596,11 @@
       "poooi/website-kai": 127
     },
     "stat": {
-      "a": 3081333,
-      "c": 4301,
-      "d": 2304640
+      "a": 3090133,
+      "c": 4332,
+      "d": 2306285
     },
-    "total": 4301
+    "total": 4332
   },
   {
     "avatar_url": "https://avatars.githubusercontent.com/u/1854100?v=4",
@@ -1806,6 +1806,23 @@
       "a": 4,
       "c": 1,
       "d": 4
+    },
+    "total": 1
+  },
+  {
+    "avatar_url": "https://avatars.githubusercontent.com/u/180265839?v=4",
+    "firstCommitTime": 1794700800,
+    "html_url": "https://github.com/GiulioSavini",
+    "id": 180265839,
+    "login": "GiulioSavini",
+    "name": "Giulio Savini",
+    "perRepo": {
+      "poooi/poi": 1
+    },
+    "stat": {
+      "a": 8,
+      "c": 1,
+      "d": 8
     },
     "total": 1
   }
