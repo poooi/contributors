@@ -687,38 +687,6 @@
     "total": 2,
     "weeks": [
       {
-        "w": 1439683200,
-        "a": 134,
-        "d": 0,
-        "c": 2
-      }
-    ],
-    "author": {
-      "login": "Dibel",
-      "id": 3395113,
-      "node_id": "MDQ6VXNlcjMzOTUxMTM=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3395113?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Dibel",
-      "html_url": "https://github.com/Dibel",
-      "followers_url": "https://api.github.com/users/Dibel/followers",
-      "following_url": "https://api.github.com/users/Dibel/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Dibel/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Dibel/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Dibel/subscriptions",
-      "organizations_url": "https://api.github.com/users/Dibel/orgs",
-      "repos_url": "https://api.github.com/users/Dibel/repos",
-      "events_url": "https://api.github.com/users/Dibel/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Dibel/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 2,
-    "weeks": [
-      {
         "w": 1442707200,
         "a": 23,
         "d": 23,
@@ -774,6 +742,38 @@
       "repos_url": "https://api.github.com/users/liu-ziyang/repos",
       "events_url": "https://api.github.com/users/liu-ziyang/events{/privacy}",
       "received_events_url": "https://api.github.com/users/liu-ziyang/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 2,
+    "weeks": [
+      {
+        "w": 1439683200,
+        "a": 134,
+        "d": 0,
+        "c": 2
+      }
+    ],
+    "author": {
+      "login": "Dibel",
+      "id": 3395113,
+      "node_id": "MDQ6VXNlcjMzOTUxMTM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3395113?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Dibel",
+      "html_url": "https://github.com/Dibel",
+      "followers_url": "https://api.github.com/users/Dibel/followers",
+      "following_url": "https://api.github.com/users/Dibel/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Dibel/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Dibel/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Dibel/subscriptions",
+      "organizations_url": "https://api.github.com/users/Dibel/orgs",
+      "repos_url": "https://api.github.com/users/Dibel/repos",
+      "events_url": "https://api.github.com/users/Dibel/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Dibel/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -979,38 +979,6 @@
     "total": 3,
     "weeks": [
       {
-        "w": 1698537600,
-        "a": 17,
-        "d": 17,
-        "c": 3
-      }
-    ],
-    "author": {
-      "login": "isso0424",
-      "id": 49902177,
-      "node_id": "MDQ6VXNlcjQ5OTAyMTc3",
-      "avatar_url": "https://avatars.githubusercontent.com/u/49902177?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/isso0424",
-      "html_url": "https://github.com/isso0424",
-      "followers_url": "https://api.github.com/users/isso0424/followers",
-      "following_url": "https://api.github.com/users/isso0424/following{/other_user}",
-      "gists_url": "https://api.github.com/users/isso0424/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/isso0424/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/isso0424/subscriptions",
-      "organizations_url": "https://api.github.com/users/isso0424/orgs",
-      "repos_url": "https://api.github.com/users/isso0424/repos",
-      "events_url": "https://api.github.com/users/isso0424/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/isso0424/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 3,
-    "weeks": [
-      {
         "w": 1503187200,
         "a": 44,
         "d": 4,
@@ -1066,6 +1034,38 @@
       "repos_url": "https://api.github.com/users/aflyhorse/repos",
       "events_url": "https://api.github.com/users/aflyhorse/events{/privacy}",
       "received_events_url": "https://api.github.com/users/aflyhorse/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 3,
+    "weeks": [
+      {
+        "w": 1698537600,
+        "a": 17,
+        "d": 17,
+        "c": 3
+      }
+    ],
+    "author": {
+      "login": "isso0424",
+      "id": 49902177,
+      "node_id": "MDQ6VXNlcjQ5OTAyMTc3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49902177?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/isso0424",
+      "html_url": "https://github.com/isso0424",
+      "followers_url": "https://api.github.com/users/isso0424/followers",
+      "following_url": "https://api.github.com/users/isso0424/following{/other_user}",
+      "gists_url": "https://api.github.com/users/isso0424/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/isso0424/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/isso0424/subscriptions",
+      "organizations_url": "https://api.github.com/users/isso0424/orgs",
+      "repos_url": "https://api.github.com/users/isso0424/repos",
+      "events_url": "https://api.github.com/users/isso0424/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/isso0424/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -5496,7 +5496,7 @@
     }
   },
   {
-    "total": 2927,
+    "total": 2929,
     "weeks": [
       {
         "w": 1433635200,
@@ -7326,6 +7326,12 @@
         "w": 1792886400,
         "a": 273,
         "d": 50,
+        "c": 2
+      },
+      {
+        "w": 1795910400,
+        "a": 11,
+        "d": 6,
         "c": 2
       }
     ],
