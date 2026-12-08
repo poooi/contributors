@@ -219,80 +219,6 @@
     "total": 13,
     "weeks": [
       {
-        "w": 1444521600,
-        "a": 5,
-        "d": 5,
-        "c": 1
-      },
-      {
-        "w": 1445126400,
-        "a": 5,
-        "d": 5,
-        "c": 1
-      },
-      {
-        "w": 1448150400,
-        "a": 1,
-        "d": 1,
-        "c": 1
-      },
-      {
-        "w": 1454198400,
-        "a": 3,
-        "d": 1,
-        "c": 1
-      },
-      {
-        "w": 1456617600,
-        "a": 15,
-        "d": 23,
-        "c": 2
-      },
-      {
-        "w": 1458432000,
-        "a": 1,
-        "d": 1,
-        "c": 1
-      },
-      {
-        "w": 1506816000,
-        "a": 5,
-        "d": 4,
-        "c": 3
-      },
-      {
-        "w": 1544313600,
-        "a": 217,
-        "d": 20,
-        "c": 3
-      }
-    ],
-    "author": {
-      "login": "KochiyaOcean",
-      "id": 8194131,
-      "node_id": "MDQ6VXNlcjgxOTQxMzE=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/8194131?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/KochiyaOcean",
-      "html_url": "https://github.com/KochiyaOcean",
-      "followers_url": "https://api.github.com/users/KochiyaOcean/followers",
-      "following_url": "https://api.github.com/users/KochiyaOcean/following{/other_user}",
-      "gists_url": "https://api.github.com/users/KochiyaOcean/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/KochiyaOcean/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/KochiyaOcean/subscriptions",
-      "organizations_url": "https://api.github.com/users/KochiyaOcean/orgs",
-      "repos_url": "https://api.github.com/users/KochiyaOcean/repos",
-      "events_url": "https://api.github.com/users/KochiyaOcean/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/KochiyaOcean/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 13,
-    "weeks": [
-      {
         "w": 1446940800,
         "a": 2,
         "d": 2,
@@ -346,6 +272,86 @@
       "repos_url": "https://api.github.com/users/ruiii/repos",
       "events_url": "https://api.github.com/users/ruiii/events{/privacy}",
       "received_events_url": "https://api.github.com/users/ruiii/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 14,
+    "weeks": [
+      {
+        "w": 1444521600,
+        "a": 5,
+        "d": 5,
+        "c": 1
+      },
+      {
+        "w": 1445126400,
+        "a": 5,
+        "d": 5,
+        "c": 1
+      },
+      {
+        "w": 1448150400,
+        "a": 1,
+        "d": 1,
+        "c": 1
+      },
+      {
+        "w": 1454198400,
+        "a": 3,
+        "d": 1,
+        "c": 1
+      },
+      {
+        "w": 1456617600,
+        "a": 15,
+        "d": 23,
+        "c": 2
+      },
+      {
+        "w": 1458432000,
+        "a": 1,
+        "d": 1,
+        "c": 1
+      },
+      {
+        "w": 1506816000,
+        "a": 5,
+        "d": 4,
+        "c": 3
+      },
+      {
+        "w": 1544313600,
+        "a": 217,
+        "d": 20,
+        "c": 3
+      },
+      {
+        "w": 1796515200,
+        "a": 82,
+        "d": 0,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "KochiyaOcean",
+      "id": 8194131,
+      "node_id": "MDQ6VXNlcjgxOTQxMzE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8194131?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/KochiyaOcean",
+      "html_url": "https://github.com/KochiyaOcean",
+      "followers_url": "https://api.github.com/users/KochiyaOcean/followers",
+      "following_url": "https://api.github.com/users/KochiyaOcean/following{/other_user}",
+      "gists_url": "https://api.github.com/users/KochiyaOcean/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/KochiyaOcean/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/KochiyaOcean/subscriptions",
+      "organizations_url": "https://api.github.com/users/KochiyaOcean/orgs",
+      "repos_url": "https://api.github.com/users/KochiyaOcean/repos",
+      "events_url": "https://api.github.com/users/KochiyaOcean/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/KochiyaOcean/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false

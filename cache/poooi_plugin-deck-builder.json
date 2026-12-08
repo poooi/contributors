@@ -3,6 +3,38 @@
     "total": 1,
     "weeks": [
       {
+        "w": 1796515200,
+        "a": 82,
+        "d": 0,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "KochiyaOcean",
+      "id": 8194131,
+      "node_id": "MDQ6VXNlcjgxOTQxMzE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8194131?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/KochiyaOcean",
+      "html_url": "https://github.com/KochiyaOcean",
+      "followers_url": "https://api.github.com/users/KochiyaOcean/followers",
+      "following_url": "https://api.github.com/users/KochiyaOcean/following{/other_user}",
+      "gists_url": "https://api.github.com/users/KochiyaOcean/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/KochiyaOcean/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/KochiyaOcean/subscriptions",
+      "organizations_url": "https://api.github.com/users/KochiyaOcean/orgs",
+      "repos_url": "https://api.github.com/users/KochiyaOcean/repos",
+      "events_url": "https://api.github.com/users/KochiyaOcean/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/KochiyaOcean/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
         "w": 1483833600,
         "a": 236,
         "d": 0,
