@@ -35,38 +35,6 @@
     "total": 1,
     "weeks": [
       {
-        "w": 1795305600,
-        "a": 370,
-        "d": 10,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "gakada",
-      "id": 13043588,
-      "node_id": "MDQ6VXNlcjEzMDQzNTg4",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13043588?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/gakada",
-      "html_url": "https://github.com/gakada",
-      "followers_url": "https://api.github.com/users/gakada/followers",
-      "following_url": "https://api.github.com/users/gakada/following{/other_user}",
-      "gists_url": "https://api.github.com/users/gakada/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/gakada/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/gakada/subscriptions",
-      "organizations_url": "https://api.github.com/users/gakada/orgs",
-      "repos_url": "https://api.github.com/users/gakada/repos",
-      "events_url": "https://api.github.com/users/gakada/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/gakada/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
         "w": 1469923200,
         "a": 20,
         "d": 0,
@@ -90,6 +58,38 @@
       "repos_url": "https://api.github.com/users/jayjayzju/repos",
       "events_url": "https://api.github.com/users/jayjayzju/events{/privacy}",
       "received_events_url": "https://api.github.com/users/jayjayzju/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1795305600,
+        "a": 370,
+        "d": 10,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "gakada",
+      "id": 13043588,
+      "node_id": "MDQ6VXNlcjEzMDQzNTg4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13043588?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/gakada",
+      "html_url": "https://github.com/gakada",
+      "followers_url": "https://api.github.com/users/gakada/followers",
+      "following_url": "https://api.github.com/users/gakada/following{/other_user}",
+      "gists_url": "https://api.github.com/users/gakada/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/gakada/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/gakada/subscriptions",
+      "organizations_url": "https://api.github.com/users/gakada/orgs",
+      "repos_url": "https://api.github.com/users/gakada/repos",
+      "events_url": "https://api.github.com/users/gakada/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/gakada/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -726,7 +726,7 @@
     }
   },
   {
-    "total": 52,
+    "total": 54,
     "weeks": [
       {
         "w": 1445731200,
@@ -838,9 +838,9 @@
       },
       {
         "w": 1796515200,
-        "a": 277,
-        "d": 15,
-        "c": 2
+        "a": 295,
+        "d": 33,
+        "c": 4
       }
     ],
     "author": {
@@ -866,7 +866,7 @@
     }
   },
   {
-    "total": 638,
+    "total": 640,
     "weeks": [
       {
         "w": 1477785600,
@@ -1287,6 +1287,12 @@
         "a": 4754,
         "d": 1039,
         "c": 17
+      },
+      {
+        "w": 1796515200,
+        "a": 40,
+        "d": 6,
+        "c": 2
       }
     ],
     "author": {
