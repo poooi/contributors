@@ -167,7 +167,7 @@
       "poooi/plugin-ship-info": 54,
       "poooi/plugin-ship-panel-patcher": 19,
       "poooi/plugin-translator": 38,
-      "poooi/poi": 2951,
+      "poooi/poi": 2956,
       "poooi/poi-asset-themes": 30,
       "poooi/poi-compact-info": 12,
       "poooi/poi-plugin-ezexped": 10,
@@ -182,11 +182,11 @@
       "ruiii/poi_theme_paper_dark": 2
     },
     "stat": {
-      "a": 611489,
-      "c": 4109,
-      "d": 515224
+      "a": 613443,
+      "c": 4114,
+      "d": 515929
     },
-    "total": 4109
+    "total": 4114
   },
   {
     "avatar_url": "https://avatars.githubusercontent.com/u/10855724?v=4",
@@ -1828,6 +1828,23 @@
       "a": 8,
       "c": 1,
       "d": 8
+    },
+    "total": 1
+  },
+  {
+    "avatar_url": "https://avatars.githubusercontent.com/u/29979060?v=4",
+    "firstCommitTime": 1796515200,
+    "html_url": "https://github.com/woshiluo",
+    "id": 29979060,
+    "login": "woshiluo",
+    "name": "Woshiluo Luo",
+    "perRepo": {
+      "poooi/poi": 1
+    },
+    "stat": {
+      "a": 1,
+      "c": 1,
+      "d": 1
     },
     "total": 1
   }
