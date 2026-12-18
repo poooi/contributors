@@ -167,7 +167,7 @@
       "poooi/plugin-ship-info": 54,
       "poooi/plugin-ship-panel-patcher": 19,
       "poooi/plugin-translator": 38,
-      "poooi/poi": 2976,
+      "poooi/poi": 2977,
       "poooi/poi-asset-themes": 30,
       "poooi/poi-compact-info": 12,
       "poooi/poi-plugin-ezexped": 10,
@@ -182,11 +182,11 @@
       "ruiii/poi_theme_paper_dark": 2
     },
     "stat": {
-      "a": 617582,
-      "c": 4134,
+      "a": 617637,
+      "c": 4135,
       "d": 516910
     },
-    "total": 4134
+    "total": 4135
   },
   {
     "avatar_url": "https://avatars.githubusercontent.com/u/10855724?v=4",
@@ -589,7 +589,7 @@
       "poooi/poi": 1240,
       "poooi/poi-asset-themes": 16,
       "poooi/poi-release": 11,
-      "poooi/poi-server": 203,
+      "poooi/poi-server": 204,
       "poooi/poi-util-transpile": 40,
       "poooi/r2-dir-list": 6,
       "poooi/r2-index": 24,
@@ -601,11 +601,11 @@
       "poooi/website-kai": 134
     },
     "stat": {
-      "a": 3114393,
-      "c": 4414,
+      "a": 3114481,
+      "c": 4415,
       "d": 2313274
     },
-    "total": 4414
+    "total": 4415
   },
   {
     "avatar_url": "https://avatars.githubusercontent.com/u/1854100?v=4",
