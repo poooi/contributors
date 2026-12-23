@@ -48,6 +48,7 @@
   "poooi/poi-plugin-leveling",
   "poooi/poi-plugin-starcraft",
   "poooi/poi-release",
+  "poooi/poi-scheduler",
   "poooi/poi-server",
   "poooi/poi-util-transpile",
   "poooi/r2-dir-list",
