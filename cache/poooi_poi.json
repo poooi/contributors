@@ -3,413 +3,29 @@
     "total": 1,
     "weeks": [
       {
-        "w": 1485043200,
-        "a": 1,
-        "d": 0,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "AlanJager",
-      "id": 8843214,
-      "node_id": "MDQ6VXNlcjg4NDMyMTQ=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/8843214?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/AlanJager",
-      "html_url": "https://github.com/AlanJager",
-      "followers_url": "https://api.github.com/users/AlanJager/followers",
-      "following_url": "https://api.github.com/users/AlanJager/following{/other_user}",
-      "gists_url": "https://api.github.com/users/AlanJager/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/AlanJager/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/AlanJager/subscriptions",
-      "organizations_url": "https://api.github.com/users/AlanJager/orgs",
-      "repos_url": "https://api.github.com/users/AlanJager/repos",
-      "events_url": "https://api.github.com/users/AlanJager/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/AlanJager/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1491696000,
+        "w": 1703980800,
         "a": 1,
         "d": 1,
         "c": 1
       }
     ],
     "author": {
-      "login": "c933103",
-      "id": 1525293,
-      "node_id": "MDQ6VXNlcjE1MjUyOTM=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1525293?v=4",
+      "login": "fengmk2",
+      "id": 156269,
+      "node_id": "MDQ6VXNlcjE1NjI2OQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/156269?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/c933103",
-      "html_url": "https://github.com/c933103",
-      "followers_url": "https://api.github.com/users/c933103/followers",
-      "following_url": "https://api.github.com/users/c933103/following{/other_user}",
-      "gists_url": "https://api.github.com/users/c933103/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/c933103/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/c933103/subscriptions",
-      "organizations_url": "https://api.github.com/users/c933103/orgs",
-      "repos_url": "https://api.github.com/users/c933103/repos",
-      "events_url": "https://api.github.com/users/c933103/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/c933103/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1497139200,
-        "a": 1,
-        "d": 1,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "ywjno",
-      "id": 842383,
-      "node_id": "MDQ6VXNlcjg0MjM4Mw==",
-      "avatar_url": "https://avatars.githubusercontent.com/u/842383?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/ywjno",
-      "html_url": "https://github.com/ywjno",
-      "followers_url": "https://api.github.com/users/ywjno/followers",
-      "following_url": "https://api.github.com/users/ywjno/following{/other_user}",
-      "gists_url": "https://api.github.com/users/ywjno/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/ywjno/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/ywjno/subscriptions",
-      "organizations_url": "https://api.github.com/users/ywjno/orgs",
-      "repos_url": "https://api.github.com/users/ywjno/repos",
-      "events_url": "https://api.github.com/users/ywjno/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/ywjno/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1459036800,
-        "a": 38,
-        "d": 33,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "Artoria2e5",
-      "id": 6459309,
-      "node_id": "MDQ6VXNlcjY0NTkzMDk=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6459309?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Artoria2e5",
-      "html_url": "https://github.com/Artoria2e5",
-      "followers_url": "https://api.github.com/users/Artoria2e5/followers",
-      "following_url": "https://api.github.com/users/Artoria2e5/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Artoria2e5/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Artoria2e5/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Artoria2e5/subscriptions",
-      "organizations_url": "https://api.github.com/users/Artoria2e5/orgs",
-      "repos_url": "https://api.github.com/users/Artoria2e5/repos",
-      "events_url": "https://api.github.com/users/Artoria2e5/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Artoria2e5/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1516492800,
-        "a": 18,
-        "d": 14,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "Senasiko",
-      "id": 14193002,
-      "node_id": "MDQ6VXNlcjE0MTkzMDAy",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14193002?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Senasiko",
-      "html_url": "https://github.com/Senasiko",
-      "followers_url": "https://api.github.com/users/Senasiko/followers",
-      "following_url": "https://api.github.com/users/Senasiko/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Senasiko/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Senasiko/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Senasiko/subscriptions",
-      "organizations_url": "https://api.github.com/users/Senasiko/orgs",
-      "repos_url": "https://api.github.com/users/Senasiko/repos",
-      "events_url": "https://api.github.com/users/Senasiko/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Senasiko/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1534636800,
-        "a": 2,
-        "d": 0,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "huhums",
-      "id": 62688424,
-      "node_id": "MDQ6VXNlcjYyNjg4NDI0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/62688424?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/huhums",
-      "html_url": "https://github.com/huhums",
-      "followers_url": "https://api.github.com/users/huhums/followers",
-      "following_url": "https://api.github.com/users/huhums/following{/other_user}",
-      "gists_url": "https://api.github.com/users/huhums/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/huhums/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/huhums/subscriptions",
-      "organizations_url": "https://api.github.com/users/huhums/orgs",
-      "repos_url": "https://api.github.com/users/huhums/repos",
-      "events_url": "https://api.github.com/users/huhums/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/huhums/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1535241600,
-        "a": 1,
-        "d": 0,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "Werseter",
-      "id": 15786037,
-      "node_id": "MDQ6VXNlcjE1Nzg2MDM3",
-      "avatar_url": "https://avatars.githubusercontent.com/u/15786037?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Werseter",
-      "html_url": "https://github.com/Werseter",
-      "followers_url": "https://api.github.com/users/Werseter/followers",
-      "following_url": "https://api.github.com/users/Werseter/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Werseter/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Werseter/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Werseter/subscriptions",
-      "organizations_url": "https://api.github.com/users/Werseter/orgs",
-      "repos_url": "https://api.github.com/users/Werseter/repos",
-      "events_url": "https://api.github.com/users/Werseter/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Werseter/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1456617600,
-        "a": 1,
-        "d": 1,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "vuryleo",
-      "id": 1854100,
-      "node_id": "MDQ6VXNlcjE4NTQxMDA=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1854100?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/vuryleo",
-      "html_url": "https://github.com/vuryleo",
-      "followers_url": "https://api.github.com/users/vuryleo/followers",
-      "following_url": "https://api.github.com/users/vuryleo/following{/other_user}",
-      "gists_url": "https://api.github.com/users/vuryleo/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/vuryleo/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/vuryleo/subscriptions",
-      "organizations_url": "https://api.github.com/users/vuryleo/orgs",
-      "repos_url": "https://api.github.com/users/vuryleo/repos",
-      "events_url": "https://api.github.com/users/vuryleo/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/vuryleo/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1618099200,
-        "a": 1,
-        "d": 1,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "SSummer-UI",
-      "id": 72781410,
-      "node_id": "MDQ6VXNlcjcyNzgxNDEw",
-      "avatar_url": "https://avatars.githubusercontent.com/u/72781410?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/SSummer-UI",
-      "html_url": "https://github.com/SSummer-UI",
-      "followers_url": "https://api.github.com/users/SSummer-UI/followers",
-      "following_url": "https://api.github.com/users/SSummer-UI/following{/other_user}",
-      "gists_url": "https://api.github.com/users/SSummer-UI/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/SSummer-UI/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/SSummer-UI/subscriptions",
-      "organizations_url": "https://api.github.com/users/SSummer-UI/orgs",
-      "repos_url": "https://api.github.com/users/SSummer-UI/repos",
-      "events_url": "https://api.github.com/users/SSummer-UI/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/SSummer-UI/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1472947200,
-        "a": 4,
-        "d": 1,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "swordfeng",
-      "id": 5018356,
-      "node_id": "MDQ6VXNlcjUwMTgzNTY=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5018356?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/swordfeng",
-      "html_url": "https://github.com/swordfeng",
-      "followers_url": "https://api.github.com/users/swordfeng/followers",
-      "following_url": "https://api.github.com/users/swordfeng/following{/other_user}",
-      "gists_url": "https://api.github.com/users/swordfeng/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/swordfeng/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/swordfeng/subscriptions",
-      "organizations_url": "https://api.github.com/users/swordfeng/orgs",
-      "repos_url": "https://api.github.com/users/swordfeng/repos",
-      "events_url": "https://api.github.com/users/swordfeng/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/swordfeng/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1627776000,
-        "a": 2,
-        "d": 1,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "axmmisaka",
-      "id": 6500159,
-      "node_id": "MDQ6VXNlcjY1MDAxNTk=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6500159?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/axmmisaka",
-      "html_url": "https://github.com/axmmisaka",
-      "followers_url": "https://api.github.com/users/axmmisaka/followers",
-      "following_url": "https://api.github.com/users/axmmisaka/following{/other_user}",
-      "gists_url": "https://api.github.com/users/axmmisaka/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/axmmisaka/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/axmmisaka/subscriptions",
-      "organizations_url": "https://api.github.com/users/axmmisaka/orgs",
-      "repos_url": "https://api.github.com/users/axmmisaka/repos",
-      "events_url": "https://api.github.com/users/axmmisaka/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/axmmisaka/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1645920000,
-        "a": 1,
-        "d": 1,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "Taikono-Himazin",
-      "id": 25480502,
-      "node_id": "MDQ6VXNlcjI1NDgwNTAy",
-      "avatar_url": "https://avatars.githubusercontent.com/u/25480502?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Taikono-Himazin",
-      "html_url": "https://github.com/Taikono-Himazin",
-      "followers_url": "https://api.github.com/users/Taikono-Himazin/followers",
-      "following_url": "https://api.github.com/users/Taikono-Himazin/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Taikono-Himazin/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Taikono-Himazin/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Taikono-Himazin/subscriptions",
-      "organizations_url": "https://api.github.com/users/Taikono-Himazin/orgs",
-      "repos_url": "https://api.github.com/users/Taikono-Himazin/repos",
-      "events_url": "https://api.github.com/users/Taikono-Himazin/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Taikono-Himazin/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 1,
-    "weeks": [
-      {
-        "w": 1669507200,
-        "a": 5,
-        "d": 4,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "IcosahedralDice",
-      "id": 39070658,
-      "node_id": "MDQ6VXNlcjM5MDcwNjU4",
-      "avatar_url": "https://avatars.githubusercontent.com/u/39070658?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/IcosahedralDice",
-      "html_url": "https://github.com/IcosahedralDice",
-      "followers_url": "https://api.github.com/users/IcosahedralDice/followers",
-      "following_url": "https://api.github.com/users/IcosahedralDice/following{/other_user}",
-      "gists_url": "https://api.github.com/users/IcosahedralDice/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/IcosahedralDice/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/IcosahedralDice/subscriptions",
-      "organizations_url": "https://api.github.com/users/IcosahedralDice/orgs",
-      "repos_url": "https://api.github.com/users/IcosahedralDice/repos",
-      "events_url": "https://api.github.com/users/IcosahedralDice/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/IcosahedralDice/received_events",
+      "url": "https://api.github.com/users/fengmk2",
+      "html_url": "https://github.com/fengmk2",
+      "followers_url": "https://api.github.com/users/fengmk2/followers",
+      "following_url": "https://api.github.com/users/fengmk2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/fengmk2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/fengmk2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/fengmk2/subscriptions",
+      "organizations_url": "https://api.github.com/users/fengmk2/orgs",
+      "repos_url": "https://api.github.com/users/fengmk2/repos",
+      "events_url": "https://api.github.com/users/fengmk2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/fengmk2/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -451,29 +67,413 @@
     "total": 1,
     "weeks": [
       {
-        "w": 1703980800,
+        "w": 1669507200,
+        "a": 5,
+        "d": 4,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "IcosahedralDice",
+      "id": 39070658,
+      "node_id": "MDQ6VXNlcjM5MDcwNjU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39070658?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/IcosahedralDice",
+      "html_url": "https://github.com/IcosahedralDice",
+      "followers_url": "https://api.github.com/users/IcosahedralDice/followers",
+      "following_url": "https://api.github.com/users/IcosahedralDice/following{/other_user}",
+      "gists_url": "https://api.github.com/users/IcosahedralDice/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/IcosahedralDice/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/IcosahedralDice/subscriptions",
+      "organizations_url": "https://api.github.com/users/IcosahedralDice/orgs",
+      "repos_url": "https://api.github.com/users/IcosahedralDice/repos",
+      "events_url": "https://api.github.com/users/IcosahedralDice/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/IcosahedralDice/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1645920000,
         "a": 1,
         "d": 1,
         "c": 1
       }
     ],
     "author": {
-      "login": "fengmk2",
-      "id": 156269,
-      "node_id": "MDQ6VXNlcjE1NjI2OQ==",
-      "avatar_url": "https://avatars.githubusercontent.com/u/156269?v=4",
+      "login": "Taikono-Himazin",
+      "id": 25480502,
+      "node_id": "MDQ6VXNlcjI1NDgwNTAy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25480502?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/fengmk2",
-      "html_url": "https://github.com/fengmk2",
-      "followers_url": "https://api.github.com/users/fengmk2/followers",
-      "following_url": "https://api.github.com/users/fengmk2/following{/other_user}",
-      "gists_url": "https://api.github.com/users/fengmk2/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/fengmk2/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/fengmk2/subscriptions",
-      "organizations_url": "https://api.github.com/users/fengmk2/orgs",
-      "repos_url": "https://api.github.com/users/fengmk2/repos",
-      "events_url": "https://api.github.com/users/fengmk2/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/fengmk2/received_events",
+      "url": "https://api.github.com/users/Taikono-Himazin",
+      "html_url": "https://github.com/Taikono-Himazin",
+      "followers_url": "https://api.github.com/users/Taikono-Himazin/followers",
+      "following_url": "https://api.github.com/users/Taikono-Himazin/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Taikono-Himazin/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Taikono-Himazin/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Taikono-Himazin/subscriptions",
+      "organizations_url": "https://api.github.com/users/Taikono-Himazin/orgs",
+      "repos_url": "https://api.github.com/users/Taikono-Himazin/repos",
+      "events_url": "https://api.github.com/users/Taikono-Himazin/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Taikono-Himazin/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1627776000,
+        "a": 2,
+        "d": 1,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "axmmisaka",
+      "id": 6500159,
+      "node_id": "MDQ6VXNlcjY1MDAxNTk=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6500159?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/axmmisaka",
+      "html_url": "https://github.com/axmmisaka",
+      "followers_url": "https://api.github.com/users/axmmisaka/followers",
+      "following_url": "https://api.github.com/users/axmmisaka/following{/other_user}",
+      "gists_url": "https://api.github.com/users/axmmisaka/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/axmmisaka/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/axmmisaka/subscriptions",
+      "organizations_url": "https://api.github.com/users/axmmisaka/orgs",
+      "repos_url": "https://api.github.com/users/axmmisaka/repos",
+      "events_url": "https://api.github.com/users/axmmisaka/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/axmmisaka/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1618099200,
+        "a": 1,
+        "d": 1,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "SSummer-UI",
+      "id": 72781410,
+      "node_id": "MDQ6VXNlcjcyNzgxNDEw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72781410?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/SSummer-UI",
+      "html_url": "https://github.com/SSummer-UI",
+      "followers_url": "https://api.github.com/users/SSummer-UI/followers",
+      "following_url": "https://api.github.com/users/SSummer-UI/following{/other_user}",
+      "gists_url": "https://api.github.com/users/SSummer-UI/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/SSummer-UI/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/SSummer-UI/subscriptions",
+      "organizations_url": "https://api.github.com/users/SSummer-UI/orgs",
+      "repos_url": "https://api.github.com/users/SSummer-UI/repos",
+      "events_url": "https://api.github.com/users/SSummer-UI/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/SSummer-UI/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1456617600,
+        "a": 1,
+        "d": 1,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "vuryleo",
+      "id": 1854100,
+      "node_id": "MDQ6VXNlcjE4NTQxMDA=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1854100?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vuryleo",
+      "html_url": "https://github.com/vuryleo",
+      "followers_url": "https://api.github.com/users/vuryleo/followers",
+      "following_url": "https://api.github.com/users/vuryleo/following{/other_user}",
+      "gists_url": "https://api.github.com/users/vuryleo/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/vuryleo/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/vuryleo/subscriptions",
+      "organizations_url": "https://api.github.com/users/vuryleo/orgs",
+      "repos_url": "https://api.github.com/users/vuryleo/repos",
+      "events_url": "https://api.github.com/users/vuryleo/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/vuryleo/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1535241600,
+        "a": 1,
+        "d": 0,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "Werseter",
+      "id": 15786037,
+      "node_id": "MDQ6VXNlcjE1Nzg2MDM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15786037?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Werseter",
+      "html_url": "https://github.com/Werseter",
+      "followers_url": "https://api.github.com/users/Werseter/followers",
+      "following_url": "https://api.github.com/users/Werseter/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Werseter/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Werseter/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Werseter/subscriptions",
+      "organizations_url": "https://api.github.com/users/Werseter/orgs",
+      "repos_url": "https://api.github.com/users/Werseter/repos",
+      "events_url": "https://api.github.com/users/Werseter/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Werseter/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1534636800,
+        "a": 2,
+        "d": 0,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "huhums",
+      "id": 62688424,
+      "node_id": "MDQ6VXNlcjYyNjg4NDI0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62688424?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/huhums",
+      "html_url": "https://github.com/huhums",
+      "followers_url": "https://api.github.com/users/huhums/followers",
+      "following_url": "https://api.github.com/users/huhums/following{/other_user}",
+      "gists_url": "https://api.github.com/users/huhums/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/huhums/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/huhums/subscriptions",
+      "organizations_url": "https://api.github.com/users/huhums/orgs",
+      "repos_url": "https://api.github.com/users/huhums/repos",
+      "events_url": "https://api.github.com/users/huhums/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/huhums/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1516492800,
+        "a": 18,
+        "d": 14,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "Senasiko",
+      "id": 14193002,
+      "node_id": "MDQ6VXNlcjE0MTkzMDAy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14193002?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Senasiko",
+      "html_url": "https://github.com/Senasiko",
+      "followers_url": "https://api.github.com/users/Senasiko/followers",
+      "following_url": "https://api.github.com/users/Senasiko/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Senasiko/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Senasiko/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Senasiko/subscriptions",
+      "organizations_url": "https://api.github.com/users/Senasiko/orgs",
+      "repos_url": "https://api.github.com/users/Senasiko/repos",
+      "events_url": "https://api.github.com/users/Senasiko/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Senasiko/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1459036800,
+        "a": 38,
+        "d": 33,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "Artoria2e5",
+      "id": 6459309,
+      "node_id": "MDQ6VXNlcjY0NTkzMDk=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6459309?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Artoria2e5",
+      "html_url": "https://github.com/Artoria2e5",
+      "followers_url": "https://api.github.com/users/Artoria2e5/followers",
+      "following_url": "https://api.github.com/users/Artoria2e5/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Artoria2e5/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Artoria2e5/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Artoria2e5/subscriptions",
+      "organizations_url": "https://api.github.com/users/Artoria2e5/orgs",
+      "repos_url": "https://api.github.com/users/Artoria2e5/repos",
+      "events_url": "https://api.github.com/users/Artoria2e5/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Artoria2e5/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1497139200,
+        "a": 1,
+        "d": 1,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "ywjno",
+      "id": 842383,
+      "node_id": "MDQ6VXNlcjg0MjM4Mw==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/842383?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ywjno",
+      "html_url": "https://github.com/ywjno",
+      "followers_url": "https://api.github.com/users/ywjno/followers",
+      "following_url": "https://api.github.com/users/ywjno/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ywjno/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ywjno/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ywjno/subscriptions",
+      "organizations_url": "https://api.github.com/users/ywjno/orgs",
+      "repos_url": "https://api.github.com/users/ywjno/repos",
+      "events_url": "https://api.github.com/users/ywjno/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ywjno/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1491696000,
+        "a": 1,
+        "d": 1,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "c933103",
+      "id": 1525293,
+      "node_id": "MDQ6VXNlcjE1MjUyOTM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1525293?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/c933103",
+      "html_url": "https://github.com/c933103",
+      "followers_url": "https://api.github.com/users/c933103/followers",
+      "following_url": "https://api.github.com/users/c933103/following{/other_user}",
+      "gists_url": "https://api.github.com/users/c933103/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/c933103/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/c933103/subscriptions",
+      "organizations_url": "https://api.github.com/users/c933103/orgs",
+      "repos_url": "https://api.github.com/users/c933103/repos",
+      "events_url": "https://api.github.com/users/c933103/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/c933103/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1485043200,
+        "a": 1,
+        "d": 0,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "AlanJager",
+      "id": 8843214,
+      "node_id": "MDQ6VXNlcjg4NDMyMTQ=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8843214?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/AlanJager",
+      "html_url": "https://github.com/AlanJager",
+      "followers_url": "https://api.github.com/users/AlanJager/followers",
+      "following_url": "https://api.github.com/users/AlanJager/following{/other_user}",
+      "gists_url": "https://api.github.com/users/AlanJager/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/AlanJager/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/AlanJager/subscriptions",
+      "organizations_url": "https://api.github.com/users/AlanJager/orgs",
+      "repos_url": "https://api.github.com/users/AlanJager/repos",
+      "events_url": "https://api.github.com/users/AlanJager/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/AlanJager/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 1,
+    "weeks": [
+      {
+        "w": 1472947200,
+        "a": 4,
+        "d": 1,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "swordfeng",
+      "id": 5018356,
+      "node_id": "MDQ6VXNlcjUwMTgzNTY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5018356?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/swordfeng",
+      "html_url": "https://github.com/swordfeng",
+      "followers_url": "https://api.github.com/users/swordfeng/followers",
+      "following_url": "https://api.github.com/users/swordfeng/following{/other_user}",
+      "gists_url": "https://api.github.com/users/swordfeng/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/swordfeng/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/swordfeng/subscriptions",
+      "organizations_url": "https://api.github.com/users/swordfeng/orgs",
+      "repos_url": "https://api.github.com/users/swordfeng/repos",
+      "events_url": "https://api.github.com/users/swordfeng/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/swordfeng/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -515,29 +515,29 @@
     "total": 1,
     "weeks": [
       {
-        "w": 1796515200,
-        "a": 1,
-        "d": 1,
+        "w": 1789257600,
+        "a": 4,
+        "d": 4,
         "c": 1
       }
     ],
     "author": {
-      "login": "woshiluo",
-      "id": 29979060,
-      "node_id": "MDQ6VXNlcjI5OTc5MDYw",
-      "avatar_url": "https://avatars.githubusercontent.com/u/29979060?v=4",
+      "login": "momocow",
+      "id": 17778751,
+      "node_id": "MDQ6VXNlcjE3Nzc4NzUx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17778751?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/woshiluo",
-      "html_url": "https://github.com/woshiluo",
-      "followers_url": "https://api.github.com/users/woshiluo/followers",
-      "following_url": "https://api.github.com/users/woshiluo/following{/other_user}",
-      "gists_url": "https://api.github.com/users/woshiluo/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/woshiluo/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/woshiluo/subscriptions",
-      "organizations_url": "https://api.github.com/users/woshiluo/orgs",
-      "repos_url": "https://api.github.com/users/woshiluo/repos",
-      "events_url": "https://api.github.com/users/woshiluo/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/woshiluo/received_events",
+      "url": "https://api.github.com/users/momocow",
+      "html_url": "https://github.com/momocow",
+      "followers_url": "https://api.github.com/users/momocow/followers",
+      "following_url": "https://api.github.com/users/momocow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/momocow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/momocow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/momocow/subscriptions",
+      "organizations_url": "https://api.github.com/users/momocow/orgs",
+      "repos_url": "https://api.github.com/users/momocow/repos",
+      "events_url": "https://api.github.com/users/momocow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/momocow/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -579,29 +579,29 @@
     "total": 1,
     "weeks": [
       {
-        "w": 1789257600,
-        "a": 4,
-        "d": 4,
+        "w": 1796515200,
+        "a": 1,
+        "d": 1,
         "c": 1
       }
     ],
     "author": {
-      "login": "momocow",
-      "id": 17778751,
-      "node_id": "MDQ6VXNlcjE3Nzc4NzUx",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17778751?v=4",
+      "login": "woshiluo",
+      "id": 29979060,
+      "node_id": "MDQ6VXNlcjI5OTc5MDYw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/29979060?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/momocow",
-      "html_url": "https://github.com/momocow",
-      "followers_url": "https://api.github.com/users/momocow/followers",
-      "following_url": "https://api.github.com/users/momocow/following{/other_user}",
-      "gists_url": "https://api.github.com/users/momocow/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/momocow/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/momocow/subscriptions",
-      "organizations_url": "https://api.github.com/users/momocow/orgs",
-      "repos_url": "https://api.github.com/users/momocow/repos",
-      "events_url": "https://api.github.com/users/momocow/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/momocow/received_events",
+      "url": "https://api.github.com/users/woshiluo",
+      "html_url": "https://github.com/woshiluo",
+      "followers_url": "https://api.github.com/users/woshiluo/followers",
+      "following_url": "https://api.github.com/users/woshiluo/following{/other_user}",
+      "gists_url": "https://api.github.com/users/woshiluo/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/woshiluo/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/woshiluo/subscriptions",
+      "organizations_url": "https://api.github.com/users/woshiluo/orgs",
+      "repos_url": "https://api.github.com/users/woshiluo/repos",
+      "events_url": "https://api.github.com/users/woshiluo/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/woshiluo/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -719,6 +719,88 @@
     "total": 2,
     "weeks": [
       {
+        "w": 1443312000,
+        "a": 7,
+        "d": 7,
+        "c": 1
+      },
+      {
+        "w": 1456012800,
+        "a": 8,
+        "d": 8,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "NatLee",
+      "id": 10178964,
+      "node_id": "MDQ6VXNlcjEwMTc4OTY0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10178964?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/NatLee",
+      "html_url": "https://github.com/NatLee",
+      "followers_url": "https://api.github.com/users/NatLee/followers",
+      "following_url": "https://api.github.com/users/NatLee/following{/other_user}",
+      "gists_url": "https://api.github.com/users/NatLee/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/NatLee/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/NatLee/subscriptions",
+      "organizations_url": "https://api.github.com/users/NatLee/orgs",
+      "repos_url": "https://api.github.com/users/NatLee/repos",
+      "events_url": "https://api.github.com/users/NatLee/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/NatLee/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 2,
+    "weeks": [
+      {
+        "w": 1633219200,
+        "a": 2,
+        "d": 3,
+        "c": 2
+      }
+    ],
+    "author": {
+      "login": "h5nc",
+      "id": 8817933,
+      "node_id": "MDQ6VXNlcjg4MTc5MzM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8817933?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/h5nc",
+      "html_url": "https://github.com/h5nc",
+      "followers_url": "https://api.github.com/users/h5nc/followers",
+      "following_url": "https://api.github.com/users/h5nc/following{/other_user}",
+      "gists_url": "https://api.github.com/users/h5nc/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/h5nc/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/h5nc/subscriptions",
+      "organizations_url": "https://api.github.com/users/h5nc/orgs",
+      "repos_url": "https://api.github.com/users/h5nc/repos",
+      "events_url": "https://api.github.com/users/h5nc/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/h5nc/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 2,
+    "weeks": [
+      {
+        "w": 1783209600,
+        "a": 278,
+        "d": 0,
+        "c": 2
+      }
+    ],
+    "author": null
+  },
+  {
+    "total": 2,
+    "weeks": [
+      {
         "w": 1442707200,
         "a": 23,
         "d": 23,
@@ -783,29 +865,35 @@
     "total": 2,
     "weeks": [
       {
-        "w": 1439683200,
-        "a": 134,
-        "d": 0,
-        "c": 2
+        "w": 1560038400,
+        "a": 3,
+        "d": 2,
+        "c": 1
+      },
+      {
+        "w": 1596931200,
+        "a": 14,
+        "d": 2,
+        "c": 1
       }
     ],
     "author": {
-      "login": "Dibel",
-      "id": 3395113,
-      "node_id": "MDQ6VXNlcjMzOTUxMTM=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3395113?v=4",
+      "login": "jie-lyu",
+      "id": 2233760,
+      "node_id": "MDQ6VXNlcjIyMzM3NjA=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2233760?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/Dibel",
-      "html_url": "https://github.com/Dibel",
-      "followers_url": "https://api.github.com/users/Dibel/followers",
-      "following_url": "https://api.github.com/users/Dibel/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Dibel/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Dibel/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Dibel/subscriptions",
-      "organizations_url": "https://api.github.com/users/Dibel/orgs",
-      "repos_url": "https://api.github.com/users/Dibel/repos",
-      "events_url": "https://api.github.com/users/Dibel/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Dibel/received_events",
+      "url": "https://api.github.com/users/jie-lyu",
+      "html_url": "https://github.com/jie-lyu",
+      "followers_url": "https://api.github.com/users/jie-lyu/followers",
+      "following_url": "https://api.github.com/users/jie-lyu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jie-lyu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jie-lyu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jie-lyu/subscriptions",
+      "organizations_url": "https://api.github.com/users/jie-lyu/orgs",
+      "repos_url": "https://api.github.com/users/jie-lyu/repos",
+      "events_url": "https://api.github.com/users/jie-lyu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jie-lyu/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -853,117 +941,29 @@
     "total": 2,
     "weeks": [
       {
-        "w": 1560038400,
-        "a": 3,
-        "d": 2,
-        "c": 1
-      },
-      {
-        "w": 1596931200,
-        "a": 14,
-        "d": 2,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "jie-lyu",
-      "id": 2233760,
-      "node_id": "MDQ6VXNlcjIyMzM3NjA=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2233760?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/jie-lyu",
-      "html_url": "https://github.com/jie-lyu",
-      "followers_url": "https://api.github.com/users/jie-lyu/followers",
-      "following_url": "https://api.github.com/users/jie-lyu/following{/other_user}",
-      "gists_url": "https://api.github.com/users/jie-lyu/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/jie-lyu/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/jie-lyu/subscriptions",
-      "organizations_url": "https://api.github.com/users/jie-lyu/orgs",
-      "repos_url": "https://api.github.com/users/jie-lyu/repos",
-      "events_url": "https://api.github.com/users/jie-lyu/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/jie-lyu/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 2,
-    "weeks": [
-      {
-        "w": 1783209600,
-        "a": 278,
+        "w": 1439683200,
+        "a": 134,
         "d": 0,
         "c": 2
       }
     ],
-    "author": null
-  },
-  {
-    "total": 2,
-    "weeks": [
-      {
-        "w": 1633219200,
-        "a": 2,
-        "d": 3,
-        "c": 2
-      }
-    ],
     "author": {
-      "login": "h5nc",
-      "id": 8817933,
-      "node_id": "MDQ6VXNlcjg4MTc5MzM=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/8817933?v=4",
+      "login": "Dibel",
+      "id": 3395113,
+      "node_id": "MDQ6VXNlcjMzOTUxMTM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3395113?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/h5nc",
-      "html_url": "https://github.com/h5nc",
-      "followers_url": "https://api.github.com/users/h5nc/followers",
-      "following_url": "https://api.github.com/users/h5nc/following{/other_user}",
-      "gists_url": "https://api.github.com/users/h5nc/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/h5nc/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/h5nc/subscriptions",
-      "organizations_url": "https://api.github.com/users/h5nc/orgs",
-      "repos_url": "https://api.github.com/users/h5nc/repos",
-      "events_url": "https://api.github.com/users/h5nc/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/h5nc/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 2,
-    "weeks": [
-      {
-        "w": 1443312000,
-        "a": 7,
-        "d": 7,
-        "c": 1
-      },
-      {
-        "w": 1456012800,
-        "a": 8,
-        "d": 8,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "NatLee",
-      "id": 10178964,
-      "node_id": "MDQ6VXNlcjEwMTc4OTY0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/10178964?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/NatLee",
-      "html_url": "https://github.com/NatLee",
-      "followers_url": "https://api.github.com/users/NatLee/followers",
-      "following_url": "https://api.github.com/users/NatLee/following{/other_user}",
-      "gists_url": "https://api.github.com/users/NatLee/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/NatLee/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/NatLee/subscriptions",
-      "organizations_url": "https://api.github.com/users/NatLee/orgs",
-      "repos_url": "https://api.github.com/users/NatLee/repos",
-      "events_url": "https://api.github.com/users/NatLee/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/NatLee/received_events",
+      "url": "https://api.github.com/users/Dibel",
+      "html_url": "https://github.com/Dibel",
+      "followers_url": "https://api.github.com/users/Dibel/followers",
+      "following_url": "https://api.github.com/users/Dibel/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Dibel/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Dibel/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Dibel/subscriptions",
+      "organizations_url": "https://api.github.com/users/Dibel/orgs",
+      "repos_url": "https://api.github.com/users/Dibel/repos",
+      "events_url": "https://api.github.com/users/Dibel/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Dibel/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -1005,35 +1005,35 @@
     "total": 3,
     "weeks": [
       {
-        "w": 1518912000,
-        "a": 1,
-        "d": 1,
-        "c": 1
+        "w": 1462665600,
+        "a": 6,
+        "d": 6,
+        "c": 2
       },
       {
-        "w": 1598745600,
-        "a": 8,
-        "d": 27,
-        "c": 2
+        "w": 1505606400,
+        "a": 4,
+        "d": 4,
+        "c": 1
       }
     ],
     "author": {
-      "login": "syncsyncsynchalt",
-      "id": 141510,
-      "node_id": "MDQ6VXNlcjE0MTUxMA==",
-      "avatar_url": "https://avatars.githubusercontent.com/u/141510?v=4",
+      "login": "ursm",
+      "id": 7548,
+      "node_id": "MDQ6VXNlcjc1NDg=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7548?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/syncsyncsynchalt",
-      "html_url": "https://github.com/syncsyncsynchalt",
-      "followers_url": "https://api.github.com/users/syncsyncsynchalt/followers",
-      "following_url": "https://api.github.com/users/syncsyncsynchalt/following{/other_user}",
-      "gists_url": "https://api.github.com/users/syncsyncsynchalt/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/syncsyncsynchalt/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/syncsyncsynchalt/subscriptions",
-      "organizations_url": "https://api.github.com/users/syncsyncsynchalt/orgs",
-      "repos_url": "https://api.github.com/users/syncsyncsynchalt/repos",
-      "events_url": "https://api.github.com/users/syncsyncsynchalt/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/syncsyncsynchalt/received_events",
+      "url": "https://api.github.com/users/ursm",
+      "html_url": "https://github.com/ursm",
+      "followers_url": "https://api.github.com/users/ursm/followers",
+      "following_url": "https://api.github.com/users/ursm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ursm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ursm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ursm/subscriptions",
+      "organizations_url": "https://api.github.com/users/ursm/orgs",
+      "repos_url": "https://api.github.com/users/ursm/repos",
+      "events_url": "https://api.github.com/users/ursm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ursm/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -1075,35 +1075,35 @@
     "total": 3,
     "weeks": [
       {
-        "w": 1462665600,
-        "a": 6,
-        "d": 6,
-        "c": 2
+        "w": 1518912000,
+        "a": 1,
+        "d": 1,
+        "c": 1
       },
       {
-        "w": 1505606400,
-        "a": 4,
-        "d": 4,
-        "c": 1
+        "w": 1598745600,
+        "a": 8,
+        "d": 27,
+        "c": 2
       }
     ],
     "author": {
-      "login": "ursm",
-      "id": 7548,
-      "node_id": "MDQ6VXNlcjc1NDg=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7548?v=4",
+      "login": "syncsyncsynchalt",
+      "id": 141510,
+      "node_id": "MDQ6VXNlcjE0MTUxMA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/141510?v=4",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/ursm",
-      "html_url": "https://github.com/ursm",
-      "followers_url": "https://api.github.com/users/ursm/followers",
-      "following_url": "https://api.github.com/users/ursm/following{/other_user}",
-      "gists_url": "https://api.github.com/users/ursm/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/ursm/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/ursm/subscriptions",
-      "organizations_url": "https://api.github.com/users/ursm/orgs",
-      "repos_url": "https://api.github.com/users/ursm/repos",
-      "events_url": "https://api.github.com/users/ursm/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/ursm/received_events",
+      "url": "https://api.github.com/users/syncsyncsynchalt",
+      "html_url": "https://github.com/syncsyncsynchalt",
+      "followers_url": "https://api.github.com/users/syncsyncsynchalt/followers",
+      "following_url": "https://api.github.com/users/syncsyncsynchalt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/syncsyncsynchalt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/syncsyncsynchalt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/syncsyncsynchalt/subscriptions",
+      "organizations_url": "https://api.github.com/users/syncsyncsynchalt/orgs",
+      "repos_url": "https://api.github.com/users/syncsyncsynchalt/repos",
+      "events_url": "https://api.github.com/users/syncsyncsynchalt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/syncsyncsynchalt/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
@@ -1429,56 +1429,6 @@
     "total": 8,
     "weeks": [
       {
-        "w": 1454803200,
-        "a": 1,
-        "d": 1,
-        "c": 1
-      },
-      {
-        "w": 1457827200,
-        "a": 52,
-        "d": 40,
-        "c": 5
-      },
-      {
-        "w": 1459641600,
-        "a": 66,
-        "d": 0,
-        "c": 1
-      },
-      {
-        "w": 1466899200,
-        "a": 6,
-        "d": 0,
-        "c": 1
-      }
-    ],
-    "author": {
-      "login": "Chibaheit",
-      "id": 6986642,
-      "node_id": "MDQ6VXNlcjY5ODY2NDI=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6986642?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Chibaheit",
-      "html_url": "https://github.com/Chibaheit",
-      "followers_url": "https://api.github.com/users/Chibaheit/followers",
-      "following_url": "https://api.github.com/users/Chibaheit/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Chibaheit/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Chibaheit/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Chibaheit/subscriptions",
-      "organizations_url": "https://api.github.com/users/Chibaheit/orgs",
-      "repos_url": "https://api.github.com/users/Chibaheit/repos",
-      "events_url": "https://api.github.com/users/Chibaheit/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Chibaheit/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    }
-  },
-  {
-    "total": 8,
-    "weeks": [
-      {
         "w": 1433635200,
         "a": 124,
         "d": 62,
@@ -1638,6 +1588,56 @@
       "repos_url": "https://api.github.com/users/nuclear357/repos",
       "events_url": "https://api.github.com/users/nuclear357/events{/privacy}",
       "received_events_url": "https://api.github.com/users/nuclear357/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "total": 8,
+    "weeks": [
+      {
+        "w": 1454803200,
+        "a": 1,
+        "d": 1,
+        "c": 1
+      },
+      {
+        "w": 1457827200,
+        "a": 52,
+        "d": 40,
+        "c": 5
+      },
+      {
+        "w": 1459641600,
+        "a": 66,
+        "d": 0,
+        "c": 1
+      },
+      {
+        "w": 1466899200,
+        "a": 6,
+        "d": 0,
+        "c": 1
+      }
+    ],
+    "author": {
+      "login": "Chibaheit",
+      "id": 6986642,
+      "node_id": "MDQ6VXNlcjY5ODY2NDI=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6986642?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Chibaheit",
+      "html_url": "https://github.com/Chibaheit",
+      "followers_url": "https://api.github.com/users/Chibaheit/followers",
+      "following_url": "https://api.github.com/users/Chibaheit/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Chibaheit/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Chibaheit/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Chibaheit/subscriptions",
+      "organizations_url": "https://api.github.com/users/Chibaheit/orgs",
+      "repos_url": "https://api.github.com/users/Chibaheit/repos",
+      "events_url": "https://api.github.com/users/Chibaheit/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Chibaheit/received_events",
       "type": "User",
       "user_view_type": "public",
       "site_admin": false
