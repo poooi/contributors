@@ -167,7 +167,7 @@
       "poooi/plugin-ship-info": 54,
       "poooi/plugin-ship-panel-patcher": 19,
       "poooi/plugin-translator": 41,
-      "poooi/poi": 3025,
+      "poooi/poi": 3027,
       "poooi/poi-asset-themes": 30,
       "poooi/poi-compact-info": 12,
       "poooi/poi-plugin-ezexped": 10,
@@ -182,11 +182,11 @@
       "ruiii/poi_theme_paper_dark": 2
     },
     "stat": {
-      "a": 643834,
-      "c": 4186,
-      "d": 527333
+      "a": 643872,
+      "c": 4188,
+      "d": 527334
     },
-    "total": 4186
+    "total": 4188
   },
   {
     "avatar_url": "https://avatars.githubusercontent.com/u/10855724?v=4",
