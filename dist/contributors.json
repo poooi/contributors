@@ -144,10 +144,10 @@
       "poooi/dev.poi.moe": 2,
       "poooi/eslint-config-poi-plugin": 1,
       "poooi/lib-battle": 70,
-      "poooi/plugin-Akashic-records": 47,
+      "poooi/plugin-Akashic-records": 49,
       "poooi/plugin-almanac": 5,
       "poooi/plugin-anchorage-repair": 8,
-      "poooi/plugin-battle-detail": 108,
+      "poooi/plugin-battle-detail": 110,
       "poooi/plugin-deck-builder": 1,
       "poooi/plugin-exp-calculator": 14,
       "poooi/plugin-expedition": 14,
@@ -161,13 +161,13 @@
       "poooi/plugin-new-window": 124,
       "poooi/plugin-prophet": 189,
       "poooi/plugin-quest": 16,
-      "poooi/plugin-report": 11,
+      "poooi/plugin-report": 12,
       "poooi/plugin-secretary": 11,
-      "poooi/plugin-senka-calc": 49,
+      "poooi/plugin-senka-calc": 52,
       "poooi/plugin-ship-info": 54,
       "poooi/plugin-ship-panel-patcher": 19,
       "poooi/plugin-translator": 41,
-      "poooi/poi": 3033,
+      "poooi/poi": 3039,
       "poooi/poi-asset-themes": 30,
       "poooi/poi-compact-info": 12,
       "poooi/poi-plugin-ezexped": 10,
@@ -182,11 +182,11 @@
       "ruiii/poi_theme_paper_dark": 2
     },
     "stat": {
-      "a": 647975,
-      "c": 4195,
-      "d": 534075
+      "a": 648293,
+      "c": 4209,
+      "d": 534102
     },
-    "total": 4195
+    "total": 4209
   },
   {
     "avatar_url": "https://avatars.githubusercontent.com/u/10855724?v=4",
